@@ -4,17 +4,14 @@
 
 This project was completed as part of my Web Development Internship at Prodigy InfoTech.
 
-### Features
+## Screenshot
+
+![Landing Page](landing-page.png)
+
+## Features
 - Responsive Landing Page
 - Fixed Navigation Bar
-- Navigation Bar changes color on scroll
-- Hover effect on menu items
-- Built using HTML, CSS, and JavaScript
-
-### Technologies Used
-- HTML5
-- CSS3
-- JavaScript
-
-### Author
-Varsha V S
+- Interactive Navigation Menu
+- Scroll Effect
+- Hover Effect
+- HTML, CSS, JavaScript
